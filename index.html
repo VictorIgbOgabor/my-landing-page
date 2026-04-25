@@ -285,7 +285,13 @@
       header { margin-bottom: 48px; }
       .divider { margin: 40px 0; }
     }
-  </style>
+  </style><link rel="manifest" href="manifest.json" />
+<meta name="theme-color" content="#7c3aed" />
+<script>
+  if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.register("service-worker.js");
+  }
+</script>
 </head>
 <body>
 
